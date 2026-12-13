@@ -18,7 +18,7 @@ Note: All books are authored with a focus on teaching art to children and young 
 
 Typeface Design (13 Digital Fonts)
 
-- [Avaz (آواز)]([لینک_کپی_شده_را_اینجا_بگذارید](https://github.com/saeed1339/My-Typefaces/releases/download/v1.0.0/Avaz.zip))
+- - [Avaz (آواز)](https://github.com/saeed1339/My-Typefaces/releases/download/v1.0.0/Avaz.zip)
 - Tabesh (تابش)
 - Chinesh (چینش)
 - Rah-Rah (راه‌راه)
