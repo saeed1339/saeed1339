@@ -20,7 +20,7 @@ Typeface Design (13 Digital Fonts)
 
 - - [Avaz (آواز)](https://github.com/saeed1339/My-Typefaces/releases/download/v1.0.0/Avaz.zip)
 - [Tabesh (تابش)](https://github.com/saeed1339/My-Typefaces/releases/download/v1.0.0/Tabesh.zip)
-- Chinesh (چینش)
+- [Chinesh (چینش)](https://github.com/saeed1339/My-Typefaces/releases/download/v1.0.0/Chinesh.zip)
 - Rah-Rah (راه‌راه)
 - Ravan (روان)
 - Sormeh (سرمه)
