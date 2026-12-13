@@ -31,7 +31,8 @@ Typeface Design (13 Digital Fonts)
 - [Hashur (هاشور)](https://github.com/saeed1339/My-Typefaces/releases/download/v1.0.0/Hashur.zip)
 - [Parandeh (پرنده)](https://github.com/saeed1339/My-Typefaces/releases/download/v1.0.0/Parandeh.zip)
 - Sepehr (سپهر)
-
+- <span dir="ltr">[Design and Implementation of a Phonemic Orthography for Persian: Machine-Readability Evaluation Based on TTS](https://zenodo.org/records/25081425)</span>
+- <span dir="rtl">[سند رسمی نگارش آوایی فارسی (نسخه ۵.۳)](https://zenodo.org/records/25081425)</span>
 Software Proficiency
 
 - Adobe Illustrator
