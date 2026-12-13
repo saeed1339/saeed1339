@@ -29,7 +29,7 @@ Typeface Design (13 Digital Fonts)
 - [Nab (ناب)](https://github.com/saeed1339/My-Typefaces/releases/download/v1.0.0/Nab.zip)
 - [Nobahar (نوبهار)](https://github.com/saeed1339/My-Typefaces/releases/download/v1.0.0/Nobahar.zip)
 - [Hashur (هاشور)](https://github.com/saeed1339/My-Typefaces/releases/download/v1.0.0/Hashur.zip)
-- Parandeh (پرنده)
+- [Parandeh (پرنده)](https://github.com/saeed1339/My-Typefaces/releases/download/v1.0.0/Parandeh.zip)
 - Sepehr (سپهر)
 
 Software Proficiency
